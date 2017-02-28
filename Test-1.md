@@ -55,14 +55,14 @@ __실내__
 
 
 그림 7) 모바일 데이터 연결상태에서 LocationManager가 엉뚱한 위치를 잡는 순간 - 본인은 대웅제약 건물 근처에 있었음 
-[!](images/Screenshot-outdoor_platform-odd-position-mobile-1.png)
+![](https://github.com/brownsoo/Choosing-Android-Location-API/blob/master/images/Screenshot-outdoor_platform-odd-position-mobile-1.png)
 
 그림 8) WiFi 에서 LocationManager 가 엉뚱한 위치를 잡는 순간 - 본인은 대웅제약 건물 근처에 있었음 
-[!](images/Screenshot-outdoor_platform-odd-position-wifi-1.jpg)
+![](https://github.com/brownsoo/Choosing-Android-Location-API/blob/master/images/Screenshot-outdoor_platform-odd-position-wifi-1.jpg)
 
 그림 9) WiFi 에서 LocationManager 가 엉뚱한 위치를 잡는 순간 - 본인은 대웅제약 건물 근처에 있었음 
-[!](images/Screenshot-outdoor_platform-odd-position-wifi-2.jpg)
+![](https://github.com/brownsoo/Choosing-Android-Location-API/blob/master/images/Screenshot-outdoor_platform-odd-position-wifi-2.jpg)
 
 그림 10) WiFi 에서 LocationManager 가 업데이트를 늦게 하는 순간
-[!](images/Screenshot_plat_long_interval_in_wifi.jpg)
+![](https://github.com/brownsoo/Choosing-Android-Location-API/blob/master/images/Screenshot_plat_long_interval_in_wifi.jpg)
 
