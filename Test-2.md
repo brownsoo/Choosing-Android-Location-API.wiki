@@ -27,10 +27,10 @@ __실외__
   * WiFi 에서 위치값이 현재위치 주변으로 30 미터 이상 튀는 현상을 보였으며, Mobile 데이터망으로 바뀌고 나서는 안정적인 모습을 보였습니다. 네트워크 프로바이더 갯수가 변경되는 구간이기도 하지만, 결국 GPS가 없는 곳에서 있는 곳으로 이동하는 경우로 볼 수 있습니다. GPS 사용 갯수가 많을 수록 높은 정확도를 보여준다고 볼 수 있습니다.
 
 
-  __실내__
+__실내__
 
-  - No Wi-Fi
-    * 모바일 데이터만 연결된 상태에서 앱을 처음 실행한 경우, 초반에 정확도 수치가 1600 이 나오기도 했습니다. [log](https://github.com/brownsoo/Choosing-Android-Location-API/blob/master/log-F800K-accuracy-1600.txt)
+- No Wi-Fi
+  * 모바일 데이터만 연결된 상태에서 앱을 처음 실행한 경우, 초반에 정확도 수치가 1600 이 나오기도 했습니다. [log](https://github.com/brownsoo/Choosing-Android-Location-API/blob/master/log-F800K-accuracy-1600.txt)
 
 
 *총 32개의 GPS에서 16개를 사용하는 상황 - 정확하고 업데이트 간격도 좋음*
